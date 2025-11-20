@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="/config.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medyser IPS</title>
+  <link rel="stylesheet" type="text/css" href="/loader.css" />
+  <style>
+    #loading-bg {
+      background-color: rgba(255, 255, 255, 0.7) !important; /* Fondo translúcido */
+    }
+    .loading-text {
+      font-size: 24px;
+      font-weight: bold;
+      color: #1b337e;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app">
+    <div id="loading-bg">
+      <div class="loading-logo">
+        <!-- Texto de carga en lugar de imagen -->
+        <div class="loading-text">Cargando...</div>
+      </div>
+      <div class="loading">
+        <div class="effect-1 effects"></div>
+        <div class="effect-2 effects"></div>
+        <div class="effect-3 effects"></div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+  <script src="/loader-config-alt.js"></script>
+</body>
+</html>

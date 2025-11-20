@@ -1,0 +1,54 @@
+/* FIX DEFINITIVO PARA SIDEBAR ACTIVO */
+/* Este archivo sobrescribe todos los estilos del sidebar */
+
+.layout-vertical-nav .nav-link > a.router-link-exact-active,
+.layout-vertical-nav .nav-link > a.router-link-active.router-link-exact-active,
+.layout-nav-type-vertical .layout-vertical-nav .nav-link > .router-link-exact-active {
+  background: #49d684 !important;
+  background-color: #49d684 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Eliminar completamente el pseudo-elemento que causa transparencia */
+.layout-vertical-nav .nav-link > a.router-link-exact-active::before,
+.layout-vertical-nav .nav-link > a.router-link-exact-active::after,
+.layout-vertical-nav .nav-link > a.router-link-active.router-link-exact-active::before,
+.layout-vertical-nav .nav-link > a.router-link-active.router-link-exact-active::after,
+.layout-nav-type-vertical .layout-vertical-nav .nav-link > .router-link-exact-active::before,
+.layout-nav-type-vertical .layout-vertical-nav .nav-link > .router-link-exact-active::after {
+  content: none !important;
+  display: none !important;
+  opacity: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Iconos y texto en blanco */
+.layout-vertical-nav .nav-link > a.router-link-exact-active .nav-item-icon,
+.layout-vertical-nav .nav-link > a.router-link-exact-active .nav-item-title,
+.layout-vertical-nav .nav-link > a.router-link-exact-active .nav-item-badge,
+.layout-nav-type-vertical .layout-vertical-nav .nav-link > .router-link-exact-active .nav-item-icon,
+.layout-nav-type-vertical .layout-vertical-nav .nav-link > .router-link-exact-active .nav-item-title,
+.layout-nav-type-vertical .layout-vertical-nav .nav-link > .router-link-exact-active .nav-item-badge {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* Mantener el fondo en hover */
+.layout-vertical-nav .nav-link > a.router-link-exact-active:hover,
+.layout-nav-type-vertical .layout-vertical-nav .nav-link > .router-link-exact-active:hover {
+  background: #49d684 !important;
+  background-color: #49d684 !important;
+}
+
+/* Hover para links NO activos */
+.layout-vertical-nav .nav-link > a:not(.router-link-active):not(.router-link-exact-active):hover::before {
+  opacity: 0.08 !important;
+}

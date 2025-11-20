@@ -1,0 +1,20 @@
+version: 2
+authtoken: 2zsAQPCaYl7yjKt6Nbn0tJZ2Q3V_3AURuCFzFFGkde9dg5EdE
+
+tunnels:
+  frontend:
+    proto: http
+    addr: 5173
+
+  backend:
+    proto: http
+    addr: 4500
+    hostname: webhookapi.ngrok.app
+
+  apiBack:
+    proto: http
+    addr: 5000
+  
+  apiFront:
+    proto: http
+    addr: 5500
